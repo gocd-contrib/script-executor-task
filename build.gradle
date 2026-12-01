@@ -61,7 +61,7 @@ repositories {
 
 ext {
     deps = [
-        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.1.0',
+        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.2.0',
     ]
 
     versions = project.ext.deps.collectEntries { lib, libGav -> [lib, libGav.split(':').last()] }
@@ -79,7 +79,7 @@ dependencies {
     testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
-    testImplementation 'org.mockito:mockito-core:5.24.0'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
     testImplementation 'org.assertj:assertj-core:3.27.7'
     testImplementation "cd.go.plugin:go-plugin-api:${project.versions.gocdPluginApi}"
 }
